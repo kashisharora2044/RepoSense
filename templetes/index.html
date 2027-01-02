@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RepoSense</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="center">
+    <h1>RepoSense</h1>
+    <p class="muted">Paste a public GitHub repository link to begin.</p>
+    <form id="load-form" class="bar">
+        <input id="repo-url" type="url" placeholder="https://github.com/owner/repo" required>
+        <button>Analyze</button>
+    </form>
+    <p id="status" role="status"></p>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
