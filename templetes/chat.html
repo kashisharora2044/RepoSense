@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RepoSense</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <span>GitHub link: <a href="{{ url }}" target="_blank" rel="noopener">{{ url }}</a></span>
+        <a href="/">New repo</a>
+    </header>
+    <main id="messages">
+        <div id="greeting">
+            <h1>Hello!</h1>
+            <p class="muted">What would you like to know about this repository?</p>
+            <div class="chips">
+                <button type="button">What does this project do?</button>
+                <button type="button">How is the code organized?</button>
+                <button type="button">Where does the program start?</button>
+            </div>
+        </div>
+    </main>
+    <form id="ask-form" class="bar">
+        <input id="question" placeholder="Ask RepoSense..." autocomplete="off" required>
+        <button aria-label="Send">&#8593;</button>
+    </form>
+    <p id="status" role="status"></p>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
